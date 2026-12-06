@@ -26,7 +26,7 @@ I'm a B.Tech Information Technology student passionate about Python programming,
 
 🌐 Live Portfolio
 
-Visit my website: "My Portfolio" https://github.com/amirthavarshini1507/Amirthavarshini-portfolio/actions/runs/47627488869
+Visit my website: "My Portfolio" https://amirthavarshini1507.github.io/Amirthavarshini-portfolio/?utm_source=.com
 
 📫 Connect With Me
 
